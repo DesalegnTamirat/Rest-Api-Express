@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Add iPhone</title>
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+
+  <body>
+    <div class="form-container">
+      <h1>📱 Add iPhone Product</h1>
+      <p class="subtitle">Week 15 MYSQL Exercise 😊</p>
+
+      <form action="http://localhost:1234/add-product" method="post">
+        <!-- Product Info -->
+        <section>
+          <h2>🛍 Product Details</h2>
+
+          <label for="product_name">Product Name</label>
+          <input type="text" name="product_name" id="product_name" required />
+
+          <label for="product_url">Product URL</label>
+          <input type="text" name="product_url" id="product_url" required />
+        </section>
+
+        <!-- Product Description -->
+        <section>
+          <h2>📝 Product Description</h2>
+
+          <label for="product_brief_description">Brief Description</label>
+          <textarea
+            name="product_brief_description"
+            id="product_brief_description"
+            rows="4"
+          ></textarea>
+
+          <label for="product_description">Detailed Description</label>
+          <textarea
+            name="product_description"
+            id="product_description"
+            rows="6"
+          ></textarea>
+
+          <label for="product_img">Image URL</label>
+          <input type="text" name="product_img" id="product_img" />
+
+          <label for="product_link">Buy Link</label>
+          <input type="text" name="product_link" id="product_link" />
+        </section>
+
+        <!-- Product Pricing -->
+        <section>
+          <h2>💰 Product Pricing</h2>
+
+          <label for="starting_price">Starting Price</label>
+          <input type="text" name="starting_price" id="starting_price" />
+
+          <label for="price_range">Price Range</label>
+          <input type="text" name="price_range" id="price_range" />
+        </section>
+
+        <!-- User Details -->
+        <section>
+          <h2>👦 User Details</h2>
+
+          <label for="user_name">User Name</label>
+          <input type="text" name="user_name" id="user_name" />
+
+          <label for="user_password">User Password</label>
+          <input type="password" name="user_password" id="user_password" />
+        </section>
+
+        <!-- Submit Button -->
+        <button type="submit">➕ Add Product</button>
+      </form>
+    </div>
+  </body>
+</html>

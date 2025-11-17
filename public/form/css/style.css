@@ -1,0 +1,107 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Roboto, sans-serif;
+  background: linear-gradient(145deg, #2b3a48, #32475a); /* darker background */
+  color: #e0e7ff; /* softer text color */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.form-container {
+  background: #1e293b; /* dark card background */
+  padding: 2.5rem;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 120, 200, 0.2); /* slightly softer shadow */
+  width: 100%;
+  max-width: 720px;
+}
+
+h1 {
+  color: #38bdf8; /* bright blue */
+  text-align: center;
+  margin-bottom: 0.3rem;
+}
+
+.subtitle {
+  color: #94a3b8; /* softer gray */
+  text-align: center;
+  margin-bottom: 2rem;
+  font-size: 0.95rem;
+}
+
+section {
+  margin-bottom: 2rem;
+  background: #293847; /* darker section background */
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: inset 0 0 10px rgba(56, 189, 248, 0.08);
+  border: 1px solid #0ea5e9; /* muted border */
+}
+
+section h2 {
+  color: #38bdf8; /* same bright blue */
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+  text-align: left;
+}
+
+label {
+  display: block;
+  color: #7dd3fc; /* lighter blue */
+  font-weight: 600;
+  margin-bottom: 0.3rem;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 1rem 1.1rem;
+  border: 1.5px solid #475569; /* dark border */
+  border-radius: 8px;
+  background: #1e293b; /* dark input */
+  color: #e0e7ff; /* text light */
+  margin-bottom: 1.2rem;
+  outline: none;
+  transition: border-color 0.25s, box-shadow 0.25s;
+  font-size: 1rem;
+}
+
+input:focus, textarea:focus {
+  border-color: #38bdf8;
+  box-shadow: 0 0 8px rgba(56, 189, 248, 0.3);
+  background: #2b3a48; /* slightly lighter focus */
+}
+
+textarea {
+  resize: vertical;
+}
+
+button {
+  display: block;
+  width: 100%;
+  background: linear-gradient(90deg, #0ea5e9, #0284c7); /* darker blue gradient */
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 1.1rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s, box-shadow 0.3s;
+  box-shadow: 0 4px 12px rgba(56, 189, 248, 0.2);
+}
+
+button:hover {
+  background: linear-gradient(90deg, #0284c7, #0ea5e9);
+  transform: scale(1.03);
+}
+
+button:active {
+  transform: scale(0.97);
+}

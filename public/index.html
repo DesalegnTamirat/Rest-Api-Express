@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>API Documentation | Product Backend</title>
+    <link rel="stylesheet" href="./css/style.css">
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>Product Backend API Documentation 📚</h1>
+        <p>Running on Port 1234</p>
+      </header>
+
+      <div class="endpoint-section">
+        <h2>Initialize Database Tables</h2>
+        <div class="endpoint-path method-get">GET</div>
+        <a href="/install" target="_blank" class="path-link">/install</a>
+        <p>
+          <strong>Description:</strong> Executes all necessary SQL queries to
+          create the core tables (products, users, orders, etc.). Run this once
+          to set up your database.
+        </p>
+        <p><strong>Response:</strong> Text confirmation on success.</p>
+      </div>
+
+      <div class="endpoint-section">
+        <h2>View All Products Data</h2>
+        <div class="endpoint-path method-get">GET</div>
+        <a href="/iphone" target="_blank" class="path-link">/iphone</a>
+        <p>
+          <strong>Description:</strong> Fetches and returns all records from the
+          database using <code>queries.showTablesQuery</code>.
+        </p>
+        <p><strong>Response:</strong> JSON array of database rows.</p>
+      </div>
+
+      <div class="endpoint-section">
+        <h2>View Single Product by ID</h2>
+        <div class="endpoint-path method-get">GET</div>
+        <a href="/iphone/1" target="_blank" class="path-link"
+          >/iphone/<code>:product_id</code></a
+        >
+        <p>
+          <strong>Description:</strong> Retrieves a single product row based on
+          the ID provided in the URL parameter.
+        </p>
+        <p>
+          <strong>Example Link:</strong>
+          <a href="/iphone/1" target="_blank" class="path-link">/iphone/1</a>
+          (Assuming product ID 1 exists)
+        </p>
+      </div>
+
+      <div class="endpoint-section">
+        <h2>Add New Product & Order</h2>
+        <div class="endpoint-path method-post">POST</div>
+        <div class="endpoint-path">/add-product</div>
+        <p>
+          <strong>Description:</strong> Inserts a new product into multiple
+          tables and creates a corresponding user and order entry. This endpoint
+          is typically targeted by an HTML form.
+        </p>
+        <p>
+          <strong>Required Body Parameters (form-urlencoded):</strong>
+          <code>product_name</code>, <code>product_url</code>,
+          <code>user_name</code>, <code>user_password</code>,
+          <code>product_brief_description</code>,
+          <code>product_description</code>, <code>product_img</code>,
+          <code>product_link</code>, <code>starting_price</code>,
+          <code>price_range</code>.
+        </p>
+      </div>
+
+      <div class="endpoint-section">
+        <h2>Product Submission Form UI</h2>
+        <div class="endpoint-path method-get">GET</div>
+        <a href="/form" target="_blank" class="path-link">/form</a>
+        <p>
+          <strong>Description:</strong> Serves the static HTML page 
+          (e.g., <code>/public/form.html</code>) which contains the form fields 
+          necessary to submit data to the 
+          <a href="#add-product-post" class="path-link"><code>/add-product</code></a> 
+          endpoint. This page acts as the frontend interface for creating a new product record.
+        </p>
+        <p><strong>Action:</strong> The form on this page uses a **POST** request to send data to <code>http://localhost:1234/add-product</code>.</p>
+      </div>
+  </body>
+</html>
